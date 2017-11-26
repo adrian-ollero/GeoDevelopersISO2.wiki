@@ -9,13 +9,9 @@ This part is in charge of providing a design for the software that implements an
 *	Art3- Every decisión taken at this moment for a specific requirement (functional or non-functional) shoud be documented in a specific .docx document.  
 
 3.1- The name of that document should follow the next rules:  
-
 3.1.1-	The first three letters should be ARC.  
-
 3.1.2-	Followed by a hyphen splitting.  
-
 3.1.3-	After that the ID of the requirement that can be solved with that  
-
 3.1.4-  If a versioning is needed and changes are made in that document, both are saved and the last one gets added a point and a incremental number( .1, .2, .3, .4…)
 
 *	Art4- Every decisión should be taken in meetings, taken into account that the different parts of the team has to expose why that decisión has been taken and why they think its the optiimal one.
