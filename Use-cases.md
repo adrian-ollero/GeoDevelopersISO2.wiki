@@ -1,0 +1,1 @@
+[Client-Server Use Cases](https://github.com/adrian-ollero/GeoDevelopersISO2/blob/master/Client-SErver.jpg?raw=true)
