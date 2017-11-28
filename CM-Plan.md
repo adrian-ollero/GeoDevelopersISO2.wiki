@@ -41,7 +41,7 @@ A Configuration Management Database (CMDB) is where the organizations configurat
 The Configuration Management Database (CMDB) will be the centralized repository for all configuration information for the project. The CMDB provides a common platform for the project team to edit, change, revise, and review CIs and also to ensure all documents and data are updated with the latest revision and release formats. This GitHub repository called "GeoDevelopersISO2" is the CMDB for the Spotif* project.
     
 ## Versioning
-    Each component of the group will be in charge of one version. The semantic versioning will be: MAJOR.MINOR.PATCH.
+Each component of the group will be in charge of one version. The semantic versioning will be: MAJOR.MINOR.PATCH.
     
 ## Configuration Status Accounting
 Accounting for the status of the configuration involves the collection, processing, and reporting of the configuration data. It is important that for the project, the COO have the ability to review configuration status at any given time. These reports will consist of the following information as part of the configuration status section:
