@@ -1,33 +1,25 @@
-# **October**    
-*	October 10th   
-Meeting from 10:00 to 11:30  
-Creation of the company  
-*	October 13th   
-Meeting from 16:00 to 20:00  
-Creation of web site  
-Creation of social networks  
-*	October 17th   
-Meeting from 10:00 to 11:30  
-Continue with web site  
-*	October 20th   
-Meeting from 09:00 to 14:00  
-Meeting about choosing the processes  
-*	October 31st   
-Meeting from 10:00 to 11:30  
-Installing all the tools we will need  
-
-# **November**  
-*	November 8th  
-Meeting from 16:00 to 18:00  
-Review at this moment  
-*	November 21st   
-Meeting from 10:00 to 11:30  
-Installing all the tools we will need  
-*	November 24th  
-Meeting from 09:00 to 14:00 and 16:00 to 20:00  
-Planning for the Project.   
-*	November 27th  
-Meeting from 09:00 to 15:00 and 18:00 to 21:00  
-Elaboration phase  
+SCHEDULE OF MEETINGS
+OCTOBER
+	October 10thMeeting from 10:00 to 11:30
+Creation of the company. We decided the name of the company and its logo.
+	October 13thMeeting from 16:00 to 20:00
+Creation of web site describing the company and creation of social networks like Instagram.
+	October 17thMeeting from 10:00 to 11:30
+Continue with web site improving the design.
+	October 20thMeeting from 09:00 to 14:00
+Choose the processes we are going to use.
+	October 31st Meeting from 10:00 to 11:30
+Install all the tools we will need such as the plugin of GitHub and Maven.
+NOVEMBER
+	November 8thMeeting from 16:00 to 18:00
+Review at this moment. We check the web site and the processes.
+	November 21stMeeting from 10:00 to 11:30
+We start talking about the Spotif* project.
+	November 24thMeeting from 09:00 to 14:00 and 16:00 to 20:00
+UDP Planning for the Spotif* project. 
+	November 27thMeeting from 09:00 to 15:00 and 18:00 to 21:00
+We start with the elaboration phase.
+	November 28thMeeting from 10:00 to 14:00 and 16:00 to 21:00
+Finish elaboration phase and start with the new phase, construction.
 
 
