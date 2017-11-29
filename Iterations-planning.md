@@ -1,3 +1,5 @@
+Here you can find which component is responsable in each iteration.
+
 Iteration 1: Enrique Garrido 
 
 Iteration 2: Beka Bekeri
