@@ -42,6 +42,14 @@ The Configuration Management Database (CMDB) will be the centralized repository 
     
 ## Versioning
 Each component of the group will be in charge of one version. The semantic versioning will be: MAJOR.MINOR.PATCH.
+
+1.MAJOR version when you make incompatible API changes,
+
+2.MINOR version when you add functionality in a backwards-compatible manner, and
+
+3.PATCH version when you make backwards-compatible bug fixes.
+
+Additional labels for pre-release and build metadata are available as extensions to the MAJOR.MINOR.PATCH format.
     
 ## Configuration Status Accounting
 Accounting for the status of the configuration involves the collection, processing, and reporting of the configuration data. It is important that for the project, the COO have the ability to review configuration status at any given time. These reports will consist of the following information as part of the configuration status section:
