@@ -33,5 +33,7 @@ We start with the elaboration phase.
 - **November 28th**-->Meeting from 10:00 to 14:00 and 16:00 to 21:00
 
 Finish elaboration phase and start with the new phase, construction.
+- **November 29th**-->Meeting from 09:00 to 14:00 and 16:00 to 20:00
 
+We continue with execution.
 
