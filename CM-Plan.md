@@ -31,7 +31,7 @@ Configuration Control is the process of systematically controlling and managing 
 The Spotif* project will use a standardized configuration control process throughout the project life cycle in order to ensure all CIs are handled in a consistent manner and any approved changes are fully vetted regarding impact and communicated to stakeholders. It is imperative that for any software changes testing is conducted by the focus group in order to validate any changes made. 
     
     
-CEO is responsible for ensuring that testing has been conducted, changes are entered into the CMDB log, and that all changes/edits are saved properly into the CMDB. CTO is responsible for assigning new version numbers and CMDB status for any changes made by the group. COO will coordinate the activities and the operations whereas CMO will be in charge of the marketing and web site.
+President approves the requirement. Each iteration is controlled by one of the member. CEO is responsible for ensuring that testing has been conducted, changes are entered into the CMDB log, and that all changes/edits are saved properly into the CMDB. CTO is responsible for assigning new version numbers and CMDB status for any changes made by the group. COO will coordinate the activities and the operations whereas CMO will be in charge of the marketing and web site.
 
 Many times a CI will have a relationship with one or more other CIs within a project.
 The president will ensure these relationships are fully understood. He will then be responsible for illustrating these relationships and co-dependencies in the CMDB.
