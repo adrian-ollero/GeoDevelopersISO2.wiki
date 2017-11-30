@@ -9,3 +9,7 @@ Iteration 3: Pablo Mora
 Iteration 4: Adrian Ollero
 
 Iteration 5: Enrique Garrido
+
+Iteration 6: Pablo Mora
+
+Due to classes' name, we have to rename some of them, so some iterations have to be uploaded 
