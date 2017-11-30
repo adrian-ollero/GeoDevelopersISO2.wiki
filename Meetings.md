@@ -26,7 +26,7 @@ Review at this moment. We check the web site and the processes.
 We start talking about the Spotif* project.
 - **November 24th**-->Meeting from 09:00 to 14:00 and 16:00 to 20:00
 
-UDP Planning for the Spotif* project. 
+UDP Planning for the Spotif* project. We finish Inception phase.
 - **November 27th**-->Meeting from 09:00 to 15:00 and 18:00 to 21:00
 
 We start with the elaboration phase.
@@ -35,5 +35,12 @@ We start with the elaboration phase.
 Finish elaboration phase and start with the new phase, construction.
 - **November 29th**-->Meeting from 09:00 to 14:00 and 16:00 to 20:00
 
-We continue with execution.
+We continue with construction.
+- **November 30th**-->Meeting from 09:00 to 14:00 and 16:00 to 20:00
+
+We continue with construction.
+## **DECEMBER**
+- **December 1st**-->Meeting from 09:00 to 14:00 and 16:00 to 20:00
+
+We finish the construction phase.
 
