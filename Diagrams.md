@@ -7,6 +7,8 @@
 [Class diagram. Iteration4](https://drive.google.com/open?id=1wVFaZTLeQY5iEWvm_q6GsbLPspmfuNDn)  
 [Class diagram. Iteration5](https://drive.google.com/open?id=1El_C3wEwVS69NC3I9QjLn0C5M-IF5ESQ)  
 [Class diagram. Iteration6](https://drive.google.com/open?id=1SUqeUkAAwxr2lQLQGHOaTur1Xgfxac02)  
+[Class diagram. Iteration7](https://drive.google.com/open?id=1blZcGbjA7m-jPdmgyVbYzA4qgYozTZpG)  
+[Class diagram. Iteration8](https://drive.google.com/open?id=1xsO-Q7rKrSziy2HzyMEr3zuWsAvkzYVy)  
 ## Design
 
 
