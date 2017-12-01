@@ -12,4 +12,8 @@ Iteration 5: Enrique Garrido
 
 Iteration 6: Pablo Mora
 
+Iteration 7: Beka Bekeri
+
+Iteration 8: Enrique Garrido
+
 Due to classes' name, we have to rename some of them, so some iterations have to be uploaded 
