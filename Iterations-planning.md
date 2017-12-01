@@ -14,6 +14,7 @@ Iteration 6: Pablo Mora
 
 Iteration 7: Beka Bekeri
 
-Iteration 8: Enrique Garrido
+Iteration 8: Adrian Ollero
 
-Due to classes' name, we have to rename some of them, so some iterations have to be uploaded 
+During the realization of the iterations, we have to fix another previous iterations to solve some problems.
+For this reason there are some iterations, that we have to change when we upload the next iterations, for example, iteration1, iteration2, iteration6
