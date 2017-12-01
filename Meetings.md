@@ -44,3 +44,4 @@ We continue with construction.
 
 We finish the construction phase.
 
+In next iteration (transition phase), which is after the delivery, we will correct the mistakes to obtain the beta version. 
