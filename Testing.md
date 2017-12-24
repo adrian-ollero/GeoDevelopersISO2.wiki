@@ -1,4 +1,4 @@
-Here you can find all the content about the testing in the Spotif Project.
+Here you can find all the content about the testing in the Spotif Project. All these documents ard reports are in the Testing branch.
 
 This document is the memory where we explain all the texting part.\
 [Documentation](https://github.com/adrian-ollero/GeoDevelopersISO2/blob/Testing/ISO__testing_report.pdf)
