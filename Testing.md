@@ -8,3 +8,7 @@ These are the excels documents it puts in the documentation.\
 [Testing values](https://github.com/adrian-ollero/GeoDevelopersISO2/blob/Testing/Testing_values.xlsx)
 \
 [All combinations](https://github.com/adrian-ollero/GeoDevelopersISO2/blob/Testing/All_combinations.xlsx)
+\
+Now we appear the index.html of each iteration to see the reports
+### Spotif
+[Spotif](https://github.com/adrian-ollero/GeoDevelopersISO2/blob/Testing/target_Spotif/site/index.html)
